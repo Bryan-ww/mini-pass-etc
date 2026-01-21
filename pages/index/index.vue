@@ -35,7 +35,8 @@
 				<view class="card menu-item" v-for="(item, index) in mainMenus" :key="index"
 					@click="handleMenuClick(item)">
 					<view class="menu-icon-wrapper" :class="'bg-color-' + index">
-						<u-icon :name="item.icon" :color="item.iconColor" size="32"></u-icon>
+						<u-icon :name="item.icon" :color="item.iconColor" size="32" v-if="item.icon"></u-icon>
+						<image :src="item.img" mode="widthFix" v-else></image>
 					</view>
 					<view class="menu-info">
 						<view class="menu-title">{{ item.title }}</view>
@@ -68,7 +69,8 @@
 	interface MenuItem {
 		title : string;
 		desc : string;
-		icon : string;
+		icon? : string;
+	    img?: string;
 		iconColor : string;
 		tag ?: string;
 		path ?: string;
@@ -86,7 +88,8 @@
 		{
 			title: '车辆管理',
 			desc: '添加非ETC车辆，目前仅支持一型客车(九座及以下小型客车) 预约开通',
-			icon: 'car-fill',
+			// icon: 'car-fill',
+			img:'/static/images/index/etc-man.svg',
 			iconColor: '#19be6b', // 绿色
 		}
 	]);
@@ -240,7 +243,7 @@
 			}
 
 			&.bg-color-1 {
-				background-color: rgba(25, 190, 107, 0.1);
+				// background-color: rgba(25, 190, 107, 0.1);
 			}
 		}
 
