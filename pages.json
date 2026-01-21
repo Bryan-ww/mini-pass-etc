@@ -1,0 +1,20 @@
+{
+	"pages": [ 
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "天山畅行",
+				"navigationBarBackgroundColor": "#3c9cff",
+				"navigationBarTextStyle": "white",
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "天山畅行",
+		"navigationBarBackgroundColor": "#3c9cff",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
